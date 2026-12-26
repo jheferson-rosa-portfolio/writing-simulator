@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Writing Simulator • V1 · Biblioteca Noturna</title><link rel=stylesheet href="style.css">
+<body>
+<header><strong><svg width="29" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6Q9 4 16 9Q23 4 29 6V25Q23 23 16 28Q9 23 3 25ZM16 9V28"/></svg>Writing Simulator</strong><div id=people></div><button id=mic hidden>Ativar voz</button><button id=music>♫ Música</button><button id=invite>Personagem e sala</button></header>
+<canvas id=hands hidden></canvas><div id=bar hidden><button id=drink>E · Beber</button><button id=smoke>F · Fumar</button></div><div id=dot></div><button id=action><kbd>E</kbd> Sentar e escrever</button>
+<footer><span>W A S D &nbsp; Caminhar</span><span>Mouse &nbsp; Olhar</span><span>V &nbsp; Câmera</span><span>Esc &nbsp; Liberar mouse</span></footer>
+<section hidden id=editor><nav><button id=library>☰ &nbsp; Projetos</button><select id=chapters></select><button id=add>＋ Capítulo</button><button id=focusBtn>⛶ &nbsp; Foco</button><button id=exitBtn>Levantar</button></nav>
+<textarea id=paper placeholder="Comece a escrever…" spellcheck=true></textarea><aside><span id=count></span><button id=download>Baixar .txt</button><span id=statusText></span></aside></section>
+<dialog id=books><h2>Seus projetos</h2><div id=list></div><button id=newBook>＋ Novo projeto</button><button onclick="this.parentNode.close()">Fechar</button></dialog>
+<dialog id=room><h2>Sala de escrita</h2><p id=description>Até quatro pessoas. Seus textos ficam neste navegador.</p><div id=cast aria-label="Escolha seu personagem"></div><input id=nickname placeholder="Seu nome" maxlength=24><button id=join>Entrar na sala</button><button id=copy hidden>Copiar convite</button><button id=leave hidden>Sair da sala</button><button onclick="this.parentNode.close()">Fechar</button></dialog>
+<div id=notice hidden></div><script type=module src="app.js"></script></body></html>
